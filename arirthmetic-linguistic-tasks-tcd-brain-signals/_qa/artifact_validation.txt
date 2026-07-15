@@ -1,0 +1,11 @@
+MANIFEST INSPECT
+
+{"kind":"table","sheet":"Manifest","address":"A1:J8","rows":8,"cols":10,"values":[["participant_id","condition","level","session","file","rows","first_sample","last_sample","duration_seconds","invalid_rows"],["TCD001","BL","0","BL","data/TCD001/TCD001_BL.csv","30434","0","30433","304.34","0"],["TCD001","AR","1","AR_01","data/TCD001/TCD001_AR_01.csv","28293","0","28292","282.93","0"],["TCD001","AR","2","AR_02","data/TCD001/TCD001_AR_02.csv","29095","0","29094","290.95","0"],["TCD001","AR","3","AR_03","data/TCD001/TCD001_AR_03.csv","29356","0","29355","293.56","0"],["TCD001","AR","4","AR_04","data/TCD001/TCD001_AR_04.csv","36086","0","36085","360.86","0"],["TCD001","AR","5","AR_05","data/TCD001/TCD001_AR_05.csv","41133","0","41132","411.33","0"],["TCD001","LI","1","LI_01","data/TCD001/TCD001_LI_01.csv","32400","0","32399","324.00","0"]]}
+
+SAMPLE INSPECT
+
+{"kind":"table","sheet":"Sample","address":"A1:L6","rows":6,"cols":12,"values":[["participant_id","condition","level","sample_index","elapsed_seconds","vfsci","vfscd","psa","co2","ecg","adic","event_code"],["TCD001","AR","1","0","0.00","108.024","105.097","93.355","0.000","0.000","0.000","0"],["TCD001","AR","1","1","0.01","107.373","104.223","95.570","0.000","0.000","0.000","0"],["TCD001","AR","1","2","0.02","106.280","102.776","97.732","0.000","0.000","0.000","0"],["TCD001","AR","1","3","0.03","104.731","100.782","99.361","0.000","0.000","0.000","0"],["TCD001","AR","1","4","0.04","102.823","98.420","100.056","0.000","0.000","0.000","0"]]}
+
+ERROR SCAN
+
+{"kind":"notice","message":"Cell search matched 0 entries."}

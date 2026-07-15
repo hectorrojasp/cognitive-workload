@@ -1,0 +1,15 @@
+{
+  "release": "2.0.0-academic",
+  "participants": 38,
+  "recordings": 348,
+  "total_rows": 12329046,
+  "total_output_bytes": 808888881,
+  "condition_recordings": {
+    "BL": 34,
+    "AR": 163,
+    "LI": 151
+  },
+  "quality_issue_count": 20,
+  "critical_or_high_issue_count": 0,
+  "unrecognized_source_files": 0
+}

@@ -1,0 +1,13 @@
+column,type,unit,description
+participant_id,string,none,Release-specific pseudonymous participant identifier (TCD001-TCD038).
+condition,categorical,none,"Recording condition code: BL, AR, or LI. Labels are retained from the source study."
+level,integer,none,Task level 1-5; baseline BL is coded 0.
+sample_index,integer,sample,Original within-recording sample counter.
+elapsed_seconds,decimal,seconds,Relative time from sample_index / 100 Hz. Clock time is intentionally excluded.
+vfsci,decimal,source instrument unit,Left-channel VFSCI measurement; values are preserved without rescaling.
+vfscd,decimal,source instrument unit,Right-channel VFSCD measurement; values are preserved without rescaling.
+psa,decimal,source instrument unit,PSA auxiliary channel; values are preserved without rescaling.
+co2,decimal,source instrument unit,CO2 auxiliary channel; values are preserved without rescaling.
+ecg,decimal,source instrument unit,ECG auxiliary channel; physiological/sensitive data.
+adic,decimal,source instrument unit,ADIC auxiliary channel; values are preserved without rescaling.
+event_code,decimal,none,Source N/event marker channel.
