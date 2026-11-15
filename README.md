@@ -1,4 +1,4 @@
-# Cerebral Hemodynamics & Arterial Blood Pressure Dataset during Arithmetic N-Back Tasks
+# Cerebral Hemodynamics and Arterial Blood Pressure Dataset during Graded-Difficulty Arithmetic Tasks
 
 ## Overview
 This dataset contains simultaneous recordings of bilateral Cerebral Blood Flow Velocity (CBFv) and continuous non-invasive Arterial Blood Pressure (ABP) from healthy young adults performing arithmetic n-back cognitive tasks. 
